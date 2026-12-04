@@ -12,7 +12,7 @@ Vehicle detection · vehicle tracking · plate detection · plate OCR · voting 
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab.svg)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX-Runtime-005ced.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-local%20app-009688.svg)
-![Tests](https://img.shields.io/badge/tests-186%20passing-2ea44f.svg)
+![Tests](https://img.shields.io/badge/tests-192%20passing-2ea44f.svg)
 ![Status](https://img.shields.io/badge/status-early%20build-orange.svg)
 
 <img src="assets/roadsentinel-demo.gif" width="860" alt="RoadSentinel demo: vehicles tracked, plate frames voting, one record per vehicle">
@@ -77,7 +77,7 @@ Early build. This is an honest scoreboard, not marketing.
 |---|---|
 | 16-vehicle private development set | 11/16 plates exact · 7/157 wrong characters · 3 confirmed · **0 wrong confirmations** |
 | 3 Delhi 4K clips, 178 vehicle records | 8 confirmed. 7 of them match the crops by eye; 1 is not yet verified |
-| Independent test set | **Not built yet.** No accuracy is claimed |
+| Human-labelled test set | Tool and `/label` page ready ([how](docs/plate-testset.md)); labels in progress. No accuracy is claimed yet |
 
 Most vehicles in far-away footage get no confirmed plate because the plate is only a few pixels tall.
 The system says "unsure" instead of guessing. Details: [docs/plate-reading.md](docs/plate-reading.md).
@@ -97,20 +97,22 @@ The system says "unsure" instead of guessing. Details: [docs/plate-reading.md](d
 - [x] Two-reader ensemble, Indian plate-layout rule
 - [x] Synthetic Indian plate generator ([docs](docs/synthetic-plates.md))
 - [x] Cloud fine-tuning notebook ([docs](docs/training.md))
-- [ ] Independent human-checked Indian plate test set
+- [x] Plate test-set tool + labelling page ([docs](docs/plate-testset.md))
+- [x] Faster runs: about 40% fewer plate searches by skipping vehicles too small to read (clips now 1–2 min on CPU)
+- [ ] Independent human-checked Indian plate test set (labelling)
 - [ ] Plate reader fine-tuned on Indian plates
 - [ ] GPU and batch speed-up
 - [ ] Traffic violation checks (helmet, triple riding, red light): later, with human review
 
 ## Docs
 
-[Plate reading](docs/plate-reading.md) · [Synthetic plates](docs/synthetic-plates.md) · [Training](docs/training.md) ·
+[Plate reading](docs/plate-reading.md) · [Test set](docs/plate-testset.md) · [Synthetic plates](docs/synthetic-plates.md) · [Training](docs/training.md) ·
 [Plate data search](docs/plate-data.md) · [Vehicle benchmark](docs/bench-vehicles.md) · [Data sources](docs/data-sources.md) · [Roadmap](docs/roadmap.md)
 
 ## Develop
 
 ```bash
-python -m pytest        # 186 tests
+python -m pytest        # 192 tests
 ```
 
 ```

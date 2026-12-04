@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Label plates: RoadSentinel</title>
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="stylesheet" href="/static/label.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/app"><img src="/static/logo.svg" alt="">RoadSentinel</a>
+  <span class="crumb">Plate test set</span>
+  <select id="set" aria-label="Test set"></select>
+  <div class="progress"><div class="bar"><i id="bar"></i></div><span id="count"></span></div>
+</header>
+<main class="wrap">
+  <p class="banner" id="banner" role="alert" hidden></p>
+  <section class="card" id="card" hidden>
+    <div class="head"><h1 id="item"></h1><span class="state" id="state"></span></div>
+    <p class="help">Read the plate yourself from these pictures of one vehicle. Type exactly what is
+      printed, letters and digits only. If you are not sure of every character, choose
+      <b>Can't read</b>: a guess makes the test wrong.</p>
+    <div class="crops" id="crops"></div>
+    <form id="form" autocomplete="off">
+      <input id="plate" maxlength="16" spellcheck="false" placeholder="e.g. DL3CAB1234" aria-label="Plate text">
+      <button type="submit" class="primary">Save <kbd>Enter</kbd></button>
+      <button type="button" id="unreadable">Can't read <kbd>Ctrl U</kbd></button>
+      <button type="button" id="clear" class="quiet">Clear</button>
+      <span class="nav"><button type="button" id="prev" class="quiet">← Back</button>
+        <button type="button" id="next" class="quiet">Next unlabelled →</button></span>
+    </form>
+    <p class="note" id="note"></p>
+  </section>
+  <section class="grid" id="grid" aria-label="All vehicles"></section>
+</main>
+<script type="module" src="/static/label.js"></script>
+</body>
+</html>

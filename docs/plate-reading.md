@@ -107,6 +107,22 @@ choice itself is lightly tuned to this set. Treat the gain as "probably real but
 measured accuracy. If the pair is not installed, the app falls back to `cct_s_v2_global` alone.
 The licence of these weights is as unclear as for the first reader.
 
+## Speed: skip vehicles too small to read (2026-12-04)
+A profile of 100 frames showed plate searching took 56% of the time, at about 49 ms a picture.
+Only 81 of 1,480 searches found a plate of the 60 px needed to read it, and no plate was ever wider
+than 41% of its vehicle. A picture whose vehicle is narrower than `min_plate_width / plate_share`
+(60 / 0.6 = 100 px) is now not searched. Such a vehicle is reported as unreadable, "too small",
+instead of "no plate found".
+
+| Clip | Before | After | Confirmed plates |
+|---|---|---|---|
+| 15035729 (30 fps) | 571 s | 124 s | the same 3 |
+| 15273441 (60 fps) | 2,154 s | 73 s | the same 2 |
+
+The earlier times came from a run of three clips in one process with little free memory, so not
+all of the gain comes from this change. The skip itself removes about 40% of plate searches. More
+threads did not help: 8 instead of 6 was only 5 to 10% faster.
+
 ## Likely next steps (not yet tried)
 1. **A bigger, independently checked truth set**, from footage that was not used to choose settings.
 2. **Fine-tune the reader on Indian plates**, using plate pictures we may train on. Most remaining

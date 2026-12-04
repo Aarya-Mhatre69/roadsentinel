@@ -86,6 +86,22 @@ def test_a_plate_too_small_to_read_says_so(clip, tmp_path):
     assert "text" not in plate
 
 
+def test_vehicles_too_small_for_a_readable_plate_are_not_searched(clip, tmp_path):
+    seen = []
+
+    class Counting(FakePlateFinder):
+        def find(self, image):
+            seen.append(image.shape[1])
+            return super().find(image)
+
+    plates = plate_models.PlateEngine(Counting(), FakeReader())
+    result = pipeline.analyse(clip, ColourDetector(), tmp_path, plates=plates)
+    smallest = pipeline.Settings.min_plate_width / pipeline.Settings.plate_share
+    assert seen and min(seen) / 1.08 >= smallest - 1  # the 40 px motorcycle never reaches the finder
+    plate = next(v for v in result["vehicles"] if v["type"] == "motorcycle")["plate"]
+    assert plate["status"] == "unreadable" and "too small" in plate["reasons"][0]
+
+
 def test_people_are_never_vehicles(clip, tmp_path):
     class WithPeople(ColourDetector):
         def detect(self, image):

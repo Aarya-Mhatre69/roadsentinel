@@ -8,11 +8,12 @@ import io
 import os
 from pathlib import Path
 
-from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, UploadFile
+from fastapi import Body, Depends, FastAPI, File, Form, Header, HTTPException, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
+from . import plate_testset
 from .detect import DFineOnnx
 from .jobs import MAX_BYTES, JobError, JobManager
 from .pipeline import VERSION
@@ -73,7 +74,7 @@ def vehicles_csv(result: dict) -> str:
     return out.getvalue()
 
 
-def create_app(jobs: JobManager | None = None) -> FastAPI:
+def create_app(jobs: JobManager | None = None, testsets: Path | None = None) -> FastAPI:
     if jobs is None:
         jobs = default_jobs()
     app = FastAPI(title="RoadSentinel", docs_url=None, redoc_url=None, openapi_url=None)
@@ -149,6 +150,51 @@ def create_app(jobs: JobManager | None = None) -> FastAPI:
     def delete(job_id: str):
         jobs.delete(job_id)
         return {"deleted": job_id}
+
+    # Plate test sets: label crops by eye. Nothing here shows a model reading.
+    sets_root = testsets or plate_testset.default_root()
+
+    def test_set(name: str) -> Path:
+        try:
+            folder = plate_testset.set_dir(name, sets_root)
+        except plate_testset.EvalError as error:
+            raise HTTPException(404, str(error)) from None
+        if not (folder / "items.json").is_file():
+            raise HTTPException(404, "no such test set")
+        return folder
+
+    @app.get("/label")
+    def label_page():
+        return FileResponse(WEB / "label.html")
+
+    @app.get("/api/testsets")
+    def test_sets():
+        names = sorted(p.parent.name for p in sets_root.glob("*/items.json")) if sets_root.is_dir() else []
+        return {"sets": names}
+
+    @app.get("/api/testsets/{name}")
+    def test_set_items(name: str):
+        items, labels = plate_testset.load(test_set(name))
+        return {"name": name, "note": items["note"],
+                "items": [{"id": r["id"], "crops": [x["crop"] for x in r["reads"]]}
+                          for r in items["records"]],
+                "labels": labels}
+
+    @app.get("/api/testsets/{name}/crops/{file}")
+    def test_set_crop(name: str, file: str):
+        folder = test_set(name)
+        items, _ = plate_testset.load(folder)
+        if file not in {x["crop"] for r in items["records"] for x in r["reads"]}:
+            raise HTTPException(404, "no such image")
+        return FileResponse(folder / "crops" / file)
+
+    @app.put("/api/testsets/{name}/labels/{item_id}", dependencies=[Depends(same_app)])
+    def test_set_label(name: str, item_id: str, body: dict = Body(...)):
+        try:
+            return plate_testset.save_label(test_set(name), item_id, str(body.get("status", "")),
+                                            str(body.get("plate", "")), str(body.get("labeller", "")))
+        except plate_testset.EvalError as error:
+            raise HTTPException(422, str(error)) from None
 
     app.mount("/static", StaticFiles(directory=WEB), name="static")
     return app
