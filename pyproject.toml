@@ -1,0 +1,30 @@
+[project]
+name = "roadsentinel"
+version = "0.1.0"
+license = "Apache-2.0"
+description = "Indian number plate recognition (ANPR/ALPR) from traffic video: one record per vehicle with multi-frame plate voting."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi", "pydantic>=2", "uvicorn", "python-multipart",
+    "numpy", "scipy", "opencv-python", "onnxruntime",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+# Extra fonts for the synthetic plate generator.
+synth = ["pillow", "matplotlib", "reportlab"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+roadsentinel = ["web/*", "sources.json", "uvh26_sample_v1.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

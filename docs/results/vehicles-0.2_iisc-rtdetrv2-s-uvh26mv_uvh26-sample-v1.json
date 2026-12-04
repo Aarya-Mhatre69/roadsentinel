@@ -1,0 +1,130 @@
+{
+ "system": {
+  "name": "IISc RT-DETRv2-S UVH-26-MV (UVH-26-MV-RT-DETRv2-S.pth, PyTorch, converted)",
+  "model_sha256": "da733d3e3934d5d0c10766ae06f33d0d8e6845902decf507b9ef22e02c854bb1",
+  "settings": {
+   "min_score": 0.01,
+   "code": "0.0.1"
+  },
+  "seconds": 276.6
+ },
+ "data": {
+  "revision": "59f82c57821e8a54dc40bc1f42e83909dbad0b70",
+  "labels_sha256": "9d279f48589e653d7749b9636c945a8763b457c067f23ea79def3fa70c8e8ab4",
+  "sample": "uvh-26-sample-v1"
+ },
+ "images": 200,
+ "any_vehicle": {
+  "labels": 2499,
+  "ap50": 0.9495067710811216,
+  "ap": 0.8112711341128224,
+  "precision": 0.8414634146341463,
+  "recall": 0.9387755102040817,
+  "recall_interval": [
+   0.9282317336792045,
+   0.9492924528301887
+  ]
+ },
+ "groups": {
+  "two_wheeler": {
+   "labels": 1204,
+   "ap50": 0.9485317234527156,
+   "ap": 0.7828301646074245,
+   "precision": 0.8114575779550399,
+   "recall": 0.9294019933554817
+  },
+  "three_wheeler": {
+   "labels": 415,
+   "ap50": 0.9451665344914679,
+   "ap": 0.8470017212986912,
+   "precision": 0.8537117903930131,
+   "recall": 0.9421686746987952
+  },
+  "car_like": {
+   "labels": 541,
+   "ap50": 0.937448211846209,
+   "ap": 0.8514971547570036,
+   "precision": 0.8941798941798942,
+   "recall": 0.9371534195933456
+  },
+  "heavy": {
+   "labels": 180,
+   "ap50": 0.806457398974177,
+   "ap": 0.6998623521204665,
+   "precision": 0.807909604519774,
+   "recall": 0.7944444444444444
+  }
+ },
+ "recall_by_source_class": {
+  "Two-wheeler": {
+   "labels": 1175,
+   "found": 1096,
+   "recall": 0.9327659574468085
+  },
+  "Three-wheeler": {
+   "labels": 415,
+   "found": 403,
+   "recall": 0.9710843373493976
+  },
+  "Hatchback": {
+   "labels": 234,
+   "found": 225,
+   "recall": 0.9615384615384616
+  },
+  "LCV": {
+   "labels": 141,
+   "found": 127,
+   "recall": 0.900709219858156
+  },
+  "Sedan": {
+   "labels": 127,
+   "found": 123,
+   "recall": 0.968503937007874
+  },
+  "SUV": {
+   "labels": 110,
+   "found": 104,
+   "recall": 0.9454545454545454
+  },
+  "Truck": {
+   "labels": 103,
+   "found": 96,
+   "recall": 0.9320388349514563
+  },
+  "Bus": {
+   "labels": 71,
+   "found": 62,
+   "recall": 0.8732394366197183
+  },
+  "MUV": {
+   "labels": 55,
+   "found": 51,
+   "recall": 0.9272727272727272
+  },
+  "Bicycle": {
+   "labels": 29,
+   "found": 24,
+   "recall": 0.8275862068965517
+  },
+  "Van": {
+   "labels": 15,
+   "found": 14,
+   "recall": 0.9333333333333333
+  },
+  "Tempo-traveller": {
+   "labels": 14,
+   "found": 14,
+   "recall": 1.0
+  },
+  "Mini-bus": {
+   "labels": 6,
+   "found": 5,
+   "recall": 0.8333333333333334
+  },
+  "Others": {
+   "labels": 4,
+   "found": 2,
+   "recall": 0.5
+  }
+ }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workspace: RoadSentinel</title>
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail" aria-label="Videos">
+    <a class="logo" href="/"><img src="/static/logo.svg" alt="">RoadSentinel</a>
+    <button type="button" class="new" id="new">+ New analysis</button>
+    <p class="rail-title">Your videos</p>
+    <nav id="videos"></nav>
+    <p class="rail-foot">Videos stay on this computer. Footage can show people and number plates: keep it private.</p>
+  </aside>
+  <main class="main">
+    <div class="banner" id="banner" role="alert" hidden></div>
+    <div id="view" aria-live="polite"></div>
+  </main>
+</div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

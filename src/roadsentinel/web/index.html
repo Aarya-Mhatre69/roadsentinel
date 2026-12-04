@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoadSentinel: turn road video into a plate list</title>
+  <meta name="description" content="Open-source tool that lists the vehicles in a road video and reads their number plates across many frames.">
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="stylesheet" href="/static/landing.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16v-3.2l1.8-4.6A2 2 0 0 1 7.700 7h8.600a2 2 0 0 1 1.9 1.200L20 12.8V16M4 13h16M6.500 16v2M17.500 16v2M3.500 16h17" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plate" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="M7 12h3M12.500 12H17" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="m8.500 12.300 2.400 2.400 4.600-5" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 4 8.500 4.500L12 13 3.500 8.500zM4 12.500 12 17l8-4.500M4 16l8 4.500 8-4.500" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><path d="M9.500 4 7.500 20M16.500 4l-2 16M5 9h15M4 15h15" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/></symbol>
+  <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="M9.600 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.3-1.100.9-1.100 1.700" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><circle cx="12" cy="16.800" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2.500" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="m6.500 16.500 4-4.200 3 2.800 1.700-1.600 2.500 3" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/><circle cx="15" cy="9.300" r="1.300" fill="currentColor"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.500 11l4.500 4.500L16.500 11M5 19.500h14" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.500 19 6v5.500c0 4.300-2.800 7.500-7 9-4.200-1.500-7-4.700-7-9V6z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 4v4M15 4v4M7 8h10v3a5 5 0 0 1-10 0zM12 16v4" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 1c1 6.500 4.500 10 11 11-6.500 1-10 4.500-11 11-1-6.500-4.500-10-11-11C7.500 11 11 7.500 12 1z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="hero-bg">
+  <div class="frame hero" id="home">
+    <header class="nav">
+      <a class="logo" href="#home"><img src="/static/logo.svg" alt="">RoadSentinel</a>
+      <nav aria-label="Sections">
+        <a href="#home" class="on">Home</a><a href="#features">Features</a><a href="#vote">Plate Voting</a><a href="#how">How It Works</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="nav-link" href="#status">Status</a>
+      <a class="nav-pill" href="/app">Open App</a>
+    </header>
+
+    <p class="badge">Read plates with <b>RoadSentinel</b></p>
+    <svg class="orbit" viewBox="0 0 140 130" aria-hidden="true">
+      <path d="M75 126C32 124 8 96 8 66 8 31 36 5 70 5c27 0 48 13 59 33" fill="none" stroke="#6f7cf5" stroke-width="1.200" stroke-dasharray="5 5"/>
+    </svg>
+    <svg class="orbit-car" aria-hidden="true"><use href="#i-car"/></svg>
+    <h1><span>Turn Road Video</span><span>Into A Plate List
+      <i class="chip a" aria-hidden="true"><svg><use href="#i-car"/></svg></i><i class="chip b" aria-hidden="true"><svg><use href="#i-plate"/></svg></i></span></h1>
+    <p class="lede">Upload a clip, follow each vehicle and read its number plate across many frames. <br>When a reading is not sure, RoadSentinel says so.</p>
+    <a class="cta" href="/app">Analyse A Video<i><svg><use href="#i-arrow"/></svg></i></a>
+
+    <section class="card-stat" aria-label="Sample summary card">
+      <p class="t">Vehicles In<br>This Clip</p>
+      <p class="s">Sample data</p>
+      <p class="big">24 <em>Sample</em></p>
+      <p class="s">Vehicles listed</p>
+      <div class="reward"><i><svg><use href="#i-plate"/></svg></i><p><b>Plates confirmed</b><br><span>9</span> of 24 vehicles</p></div>
+      <svg class="spark one" aria-hidden="true"><use href="#i-spark"/></svg><svg class="spark two" aria-hidden="true"><use href="#i-spark"/></svg>
+      <a class="round" href="/app" aria-label="Open the app"><svg><use href="#i-arrow"/></svg></a>
+    </section>
+    <div class="skeleton s1" aria-hidden="true"><i></i><b></b><b></b></div>
+    <div class="skeleton s2" aria-hidden="true"><i></i><b></b><b></b></div>
+
+    <section class="card-main" aria-label="How one plate is read, sample">
+      <p class="tag">RoadSentinel Plate Vote</p>
+      <h2>Reading <b>6 frames</b><br>For One Plate</h2>
+      <div class="meter">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="25" fill="none" stroke="#dfe3fb" stroke-width="5"/><circle cx="30" cy="30" r="25" fill="none" stroke="#5566f6" stroke-width="5" stroke-linecap="round" stroke-dasharray="139 157" transform="rotate(-90 30 30)"/></svg>
+        <strong>6/6</strong>
+      </div>
+      <p class="meter-text">Sample: every frame votes<br>on every character of<br>one made-up plate</p>
+      <svg class="scene" viewBox="0 0 240 136" role="img" aria-label="Illustration of the back of a car with a made-up number plate inside a reading frame">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4ee"/><stop offset=".65" stop-color="#e9d9e2"/><stop offset="1" stop-color="#b9b6cd"/></linearGradient>
+          <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33488f"/><stop offset="1" stop-color="#0e1546"/></linearGradient>
+        </defs>
+        <rect width="240" height="136" fill="url(#sky)"/>
+        <path d="M0 96h240v40H0z" fill="#4a4d6b"/><path d="M118 96 96 136M150 96l40 40" stroke="#c9cbe0" stroke-width="2" stroke-dasharray="9 7"/>
+        <path d="M62 66 78 32c2-5 6-8 12-8h60c6 0 10 3 12 8l16 34c8 3 12 8 12 16v30H50V82c0-8 4-13 12-16z" fill="url(#body)"/>
+        <path d="m77 63 12-27c1-3 3-4 6-4h50c3 0 5 1 6 4l12 27z" fill="#9fc0ee"/>
+        <rect x="56" y="108" width="22" height="18" rx="5" fill="#080c28"/><rect x="162" y="108" width="22" height="18" rx="5" fill="#080c28"/>
+        <rect x="56" y="76" width="22" height="9" rx="4" fill="#ff6a5c"/><rect x="162" y="76" width="22" height="9" rx="4" fill="#ff6a5c"/>
+        <rect x="88" y="82" width="64" height="19" rx="2.500" fill="#fff"/>
+        <text x="120" y="95.500" text-anchor="middle" font-size="9.600" font-weight="700" font-family="Bahnschrift, Arial" fill="#0b0f2c">XX01DE4821</text>
+        <path d="M82 84v-8h9M158 84v-8h-9M82 99v8h9M158 99v8h-9" fill="none" stroke="#7dffb2" stroke-width="2.200" stroke-linecap="round"/>
+      </svg>
+    </section>
+    <div class="float-pill"><span class="faces" aria-hidden="true"><i>8</i><i>B</i><i>?</i></span><p><b>Unsure stays unsure</b><br>A weak character is not passed off as read</p></div>
+
+    <section class="card-glass" aria-label="Sample confirmed plate">
+      <p class="tag"><svg><use href="#i-check"/></svg>Plate Confirmed</p>
+      <p class="s">Sample vehicle V007</p>
+      <p class="route">XX01 DE<br>4821</p>
+      <p class="s"><b>6 frames</b> voted on this reading</p>
+      <svg class="loop" viewBox="0 0 90 70" aria-hidden="true"><path d="M20 5c38-9 66 10 65 33-1 20-23 31-49 28" fill="none" stroke="#cfd6ff" stroke-width="1.200" stroke-dasharray="4 4"/></svg>
+      <svg class="loop-car" aria-hidden="true"><use href="#i-car"/></svg>
+      <a class="round" href="#vote" aria-label="See how voting works"><svg><use href="#i-arrow"/></svg></a>
+    </section>
+  </div>
+  <svg class="notch" viewBox="0 0 912 56" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 56V50H205C240 50 250 46 272 34L304 13C316 4 326 0 344 0H568C586 0 596 4 608 13L640 34C662 46 672 50 707 50H912V56Z" fill="#eef0f7"/>
+  </svg>
+</div>
+
+<main>
+  <section class="frame features" id="features">
+    <p class="pill">Features Section</p>
+    <h2>Plate Reading You Can Check,<br>Frame By Frame With RoadSentinel</h2>
+    <p class="sub">One record for each vehicle, the pictures behind every reading,<br>and a clear label when the system is not sure.</p>
+    <div class="grid">
+      <article class="hot"><i><svg><use href="#i-layers"/></svg></i><h3>Multi-Frame<br>Plate Voting</h3><p>Readable frames vote<br>on each character.</p><a href="#vote">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-car"/></svg></i><h3>Vehicle-Only<br>Tracking</h3><p>People are left out. Each<br>vehicle gets a number.</p><a href="#how">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-hash"/></svg></i><h3>One Record<br>Per Vehicle</h3><p>Tracks with one confirmed<br>plate are joined.</p><a href="#how">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-question"/></svg></i><h3>Unsure Is<br>An Answer</h3><p>Weak or conflicting<br>readings are marked.</p><a href="#vote">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-image"/></svg></i><h3>Plate Pictures<br>You Can Inspect</h3><p>See the crops that<br>produced a reading.</p><a href="#how">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-download"/></svg></i><h3>Vehicle List<br>Export</h3><p>Download the results<br>as a CSV file.</p><a href="#how">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-shield"/></svg></i><h3>Runs On Your<br>Computer</h3><p>Videos are processed<br>locally. No account.</p><a href="#faq">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+      <article><i><svg><use href="#i-plug"/></svg></i><h3>Replaceable<br>Models</h3><p>Plug in another detector<br>or plate reader.</p><a href="#faq">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+    </div>
+  </section>
+
+  <section class="vote-band" id="vote">
+    <div class="wide">
+      <div class="vote-copy">
+        <p class="pill dark">Plate Voting</p>
+        <h2>Six Imperfect Reads,<br>One Careful Answer</h2>
+        <p>A single frame can mistake 8 for B or 1 for 7. RoadSentinel keeps the probability of every character in every usable frame and combines them, giving clearer pictures more weight. If the evidence stays weak, the plate is marked unsure.</p>
+        <p class="small">The table is a made-up example that shows the method.</p>
+      </div>
+      <table class="vote-table" aria-label="Made-up example: six readings of one plate and the voted result">
+        <tbody>
+          <tr><th>Frame 12</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td class="off">B</td><td>2</td><td>1</td></tr>
+          <tr><th>Frame 18</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td>8</td><td>2</td><td>1</td></tr>
+          <tr><th>Frame 24</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td>8</td><td>2</td><td class="off">7</td></tr>
+          <tr><th>Frame 30</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td>8</td><td>2</td><td>1</td></tr>
+          <tr><th>Frame 36</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td>8</td><td>2</td><td>1</td></tr>
+          <tr><th>Frame 42</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td>8</td><td>2</td><td>1</td></tr>
+          <tr class="voted"><th>Voted</th><td>X</td><td>X</td><td>0</td><td>1</td><td>D</td><td>E</td><td>4</td><td>8</td><td>2</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wide steps-section" id="how">
+    <p class="pill">How It Works</p>
+    <h2>From Upload To Plate List In Four Steps</h2>
+    <ol class="steps">
+      <li><b>01</b><h3>Upload a clip</h3><p>Choose a road video. A still camera that sees plates clearly gives the best chance.</p></li>
+      <li><b>02</b><h3>Follow vehicles</h3><p>Each vehicle is tracked and its largest, most confidently detected pictures are kept.</p></li>
+      <li><b>03</b><h3>Read and vote</h3><p>Plates are found in those pictures, read one by one and combined.</p></li>
+      <li><b>04</b><h3>Check the list</h3><p>Open a vehicle to see its pictures, readings and reasons, then export the list.</p></li>
+    </ol>
+  </section>
+
+  <section class="wide status-section" id="status">
+    <div class="status-card">
+      <h2>Where the project stands</h2>
+      <p>This is an early open-source build. <strong>No plate or vehicle-counting accuracy has been measured for this workflow.</strong>
+        Plate reading needs two model files that are not part of the code, and the candidate reader does not list India among its plate regions.
+        One vehicle can be counted twice if tracking breaks and its plate is not confirmed. Violation checks are not part of this version.</p>
+      <a class="cta" href="/app">Open The App<i><svg><use href="#i-arrow"/></svg></i></a>
+    </div>
+  </section>
+
+  <section class="wide faq" id="faq">
+    <p class="pill">FAQ</p>
+    <h2>Questions People Ask</h2>
+    <details><summary>Will it read every plate?</summary><p>No. A plate must be large and sharp enough in the video. Small, blurred, hidden or dirty plates are reported as unreadable or unsure.</p></details>
+    <details><summary>Are videos uploaded to a server?</summary><p>No. The app runs on your computer and listens only to it. If your project folder is synced by a cloud service, that service may still copy the files.</p></details>
+    <details><summary>Can I use a different model?</summary><p>Yes. The vehicle detector, plate detector and plate reader each sit behind a small interface. Check every model's licence before sharing it.</p></details>
+    <details><summary>Does it issue fines?</summary><p>No. It lists vehicles and plate readings. It is not a government service and is not connected to one.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wide"><a class="logo" href="#home"><img src="/static/logo.svg" alt="">RoadSentinel</a>
+    <p>An independent open-source project. All plates and numbers shown on this page are made up.</p></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,1213 @@
+{
+ "dataset": "iisc-aim/UVH-26",
+ "revision": "59f82c57821e8a54dc40bc1f42e83909dbad0b70",
+ "rule": "From the 5,297 validation image paths at this revision, take the 200 with the smallest SHA-256 of 'roadsentinel-v1:' + path. The majority-vote label file is added.",
+ "files": [
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/103510.png",
+   "path": "data/sources/uvh-26/val/000/103510.png",
+   "bytes": 3045935,
+   "sha256": "affe00be6a344018cab8f94901b441c941c489263f8d35173c36b942f1c48443"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/109197.png",
+   "path": "data/sources/uvh-26/val/000/109197.png",
+   "bytes": 3312239,
+   "sha256": "7460b7fbc9566665f5114c9a5d1a9372a632ee049e75dc4fdc10324ba7a0eef7"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/110224.png",
+   "path": "data/sources/uvh-26/val/000/110224.png",
+   "bytes": 2835751,
+   "sha256": "f92999a0531708b7a6bf918265f13657c099af0808d34c3a6db6c0bdcd4da9c9"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/111236.png",
+   "path": "data/sources/uvh-26/val/000/111236.png",
+   "bytes": 3720433,
+   "sha256": "2c3221f541dc5105c9937c470ec0b562f0b47eb230bcdd11ddbe36937a3369e5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/112255.png",
+   "path": "data/sources/uvh-26/val/000/112255.png",
+   "bytes": 2707364,
+   "sha256": "529d637a6983cbe95823b78949648b0ab9abb0222b2496cc7185339ff9fc3dc4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/121133.png",
+   "path": "data/sources/uvh-26/val/000/121133.png",
+   "bytes": 3981907,
+   "sha256": "10642ff3aacaf9b072facf6fb2c6de1334e14e56bae44fb924a62b44aa81c071"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/124521.png",
+   "path": "data/sources/uvh-26/val/000/124521.png",
+   "bytes": 4197675,
+   "sha256": "29f886c54fb11d8a8e612ffbf18bd493ff6c1b9812597eace12153d4a5e43a40"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/127169.png",
+   "path": "data/sources/uvh-26/val/000/127169.png",
+   "bytes": 4369648,
+   "sha256": "2e5f9486454aae6b80305f562863331e0629a7a336f0e9339f89c86bda12eb59"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/128408.png",
+   "path": "data/sources/uvh-26/val/000/128408.png",
+   "bytes": 3124197,
+   "sha256": "a5a240cfd23b4b02271576ea13f78e27aac1cdb901ef86b5f6c4d8f78010d6c7"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/129291.png",
+   "path": "data/sources/uvh-26/val/000/129291.png",
+   "bytes": 2998928,
+   "sha256": "3e69091668992aff9471cee27ba95bdd1c1b6886dfcda4d2c19dbb350adadfa6"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/144217.png",
+   "path": "data/sources/uvh-26/val/000/144217.png",
+   "bytes": 4297306,
+   "sha256": "2c49ca9e8073dffd0b9335e4c1f798b69f673f088f4a2d6da93f6de7a769b0a4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/145635.png",
+   "path": "data/sources/uvh-26/val/000/145635.png",
+   "bytes": 3049132,
+   "sha256": "54a857daf0a2c39d4829096268846de95c3828639483d7896769d1c7049d09c0"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/148632.png",
+   "path": "data/sources/uvh-26/val/000/148632.png",
+   "bytes": 3727681,
+   "sha256": "a9cc817a8afbf4666f0d54001d97618816341f154a834e7d96c751690c767314"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/153035.png",
+   "path": "data/sources/uvh-26/val/000/153035.png",
+   "bytes": 2928997,
+   "sha256": "5a84c59048a1611e9bf313623e75edd602e114f63f7fa9f06ca9c704b7f5be83"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/15717.png",
+   "path": "data/sources/uvh-26/val/000/15717.png",
+   "bytes": 2839449,
+   "sha256": "6fb27bcd4bef5eb261dbab1762b6c04c08c1e6a7930e32488ea333785a97b534"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/15738.png",
+   "path": "data/sources/uvh-26/val/000/15738.png",
+   "bytes": 3902113,
+   "sha256": "96068aea37bf5d9bd2a802de73c8ae973b680649748e06cb408231e6dd659d19"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/159579.png",
+   "path": "data/sources/uvh-26/val/000/159579.png",
+   "bytes": 3316468,
+   "sha256": "f3c31f57520107b6cc428c89f3cdba8e88c451e0f7a8f9a65565e5aa724c51f5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/171230.png",
+   "path": "data/sources/uvh-26/val/000/171230.png",
+   "bytes": 3986909,
+   "sha256": "225a433beff377c243eb7aa526bdde42021643ec49db4a530b37b16de8e6f5f9"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/178181.png",
+   "path": "data/sources/uvh-26/val/000/178181.png",
+   "bytes": 3401642,
+   "sha256": "a04548d4f458e1717972abe68ff2698a062c98fbb7f6bd9836b452d4bab57107"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/178500.png",
+   "path": "data/sources/uvh-26/val/000/178500.png",
+   "bytes": 3168120,
+   "sha256": "c39d493356a1bd6f6b998f0c8417c1e297889bc09ad8ff5ad4e5f0a51ffdde03"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/179891.png",
+   "path": "data/sources/uvh-26/val/000/179891.png",
+   "bytes": 3431511,
+   "sha256": "2adcefcaf3098ea94153bba7d3e03503c1594c103c816832edfaa87c1169be22"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/182285.png",
+   "path": "data/sources/uvh-26/val/000/182285.png",
+   "bytes": 3618170,
+   "sha256": "2a115e71df05d62d0905761651e679e32f94a5a02c477d93b888ddadf28d81c6"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/192157.png",
+   "path": "data/sources/uvh-26/val/000/192157.png",
+   "bytes": 3555438,
+   "sha256": "666c78ffa60b914713daeae33bc933933ef8a509a906d478a8805ccad209b7c5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/193692.png",
+   "path": "data/sources/uvh-26/val/000/193692.png",
+   "bytes": 3203740,
+   "sha256": "b31b254419daa57a10245b169aff08e6854d66ddb4e922448c2e1ba1c841a22d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/197050.png",
+   "path": "data/sources/uvh-26/val/000/197050.png",
+   "bytes": 2660526,
+   "sha256": "3984e6781967ae3274be8903b997703297c365596a8b37839351900a00fe9934"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/202676.png",
+   "path": "data/sources/uvh-26/val/000/202676.png",
+   "bytes": 3150025,
+   "sha256": "16985f3d09bab7713db6bb194fddd01a212c59113830f8eacf89fb4475350f08"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/205368.png",
+   "path": "data/sources/uvh-26/val/000/205368.png",
+   "bytes": 2917443,
+   "sha256": "14f9a022b9d5393e93153fa9d893320e7e29e9c8c301cf024032ba5759e57ffb"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/22182.png",
+   "path": "data/sources/uvh-26/val/000/22182.png",
+   "bytes": 3260107,
+   "sha256": "bb318649300d462aec1d507c6ddecd9e3e599533dbf65dfc2e3529aedc9a700d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/22408.png",
+   "path": "data/sources/uvh-26/val/000/22408.png",
+   "bytes": 4100104,
+   "sha256": "d26223880555754ec6824a6509af218b9cf5352dd18a77a244d0a8aca2c77c07"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/228169.png",
+   "path": "data/sources/uvh-26/val/000/228169.png",
+   "bytes": 2998777,
+   "sha256": "d72be95ccf2b337baf996f9462034d6e1e6faade4ea9bfc3a3afaecb9b385ded"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/229944.png",
+   "path": "data/sources/uvh-26/val/000/229944.png",
+   "bytes": 3595418,
+   "sha256": "e44cc2f3e76938c22daaad835339ee61f4eed696dd33202ce65fd183a32d7d60"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/230233.png",
+   "path": "data/sources/uvh-26/val/000/230233.png",
+   "bytes": 3507032,
+   "sha256": "0e73a3a02f6195183a808372f5c5b593a8fc6a7313f259c2fc9eaefdd38a9594"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/242787.png",
+   "path": "data/sources/uvh-26/val/000/242787.png",
+   "bytes": 2944530,
+   "sha256": "366aba6f4c1a9d2a2276b6b7450d1fd104fb06b4a9c706a4b2b8d72553f625e1"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/256074.png",
+   "path": "data/sources/uvh-26/val/000/256074.png",
+   "bytes": 3010113,
+   "sha256": "ccfeab75075f6a7d73ecb0c4dc7bc5a7db9c237bbabb27cfc64a08ee22cb2eba"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/264845.png",
+   "path": "data/sources/uvh-26/val/000/264845.png",
+   "bytes": 2770840,
+   "sha256": "72c29255f3932077d068c9a4cf283eb6cb5c8bedc3bbc7b35d1c06a752d7b733"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/26528.png",
+   "path": "data/sources/uvh-26/val/000/26528.png",
+   "bytes": 3481505,
+   "sha256": "c7be91342d064ff924cd6081a3a16a250e343091f5eeac4dc2630887ee7cd4a1"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/266861.png",
+   "path": "data/sources/uvh-26/val/000/266861.png",
+   "bytes": 4174521,
+   "sha256": "2dcc0503391dd16268fc2a853263cac5fb72b411870dcc502df3e3806e75e11b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/26913.png",
+   "path": "data/sources/uvh-26/val/000/26913.png",
+   "bytes": 3004924,
+   "sha256": "9e4311a221fe9df2442abe0a2d5634e23bc111c65b499ed35dc4f445af239c29"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/273294.png",
+   "path": "data/sources/uvh-26/val/000/273294.png",
+   "bytes": 3248210,
+   "sha256": "22460c516d57fbadef62c99e2e079188e8f800d94f42f134e2be4fe128673b9d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/273771.png",
+   "path": "data/sources/uvh-26/val/000/273771.png",
+   "bytes": 3233619,
+   "sha256": "6c0123d497668789a7ba2c94f9aa30f2fb58b5424daeee0ae840c77f1f56166b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/277041.png",
+   "path": "data/sources/uvh-26/val/000/277041.png",
+   "bytes": 3617436,
+   "sha256": "6d57a1461a446e615c964c081f65d9937fea59e087877c8718626d18bfbc6e33"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/279109.png",
+   "path": "data/sources/uvh-26/val/000/279109.png",
+   "bytes": 4165438,
+   "sha256": "8c6a0caacc54cee83bf52189ecabdfe0133b498e4ed609b00b2ee547abc0a183"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/28302.png",
+   "path": "data/sources/uvh-26/val/000/28302.png",
+   "bytes": 3189275,
+   "sha256": "6f18058883341eec756e61d856528b6fc6fc7d314fc8b51d2db89c6b6157f1d0"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/286071.png",
+   "path": "data/sources/uvh-26/val/000/286071.png",
+   "bytes": 3166013,
+   "sha256": "ef6a5f2a4c1425fe16534cab558509d314b00604a21937cec383c32d78951765"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/287308.png",
+   "path": "data/sources/uvh-26/val/000/287308.png",
+   "bytes": 3820976,
+   "sha256": "706da6b65c3ff87496b90c8e44433f95fdf72a85096daecb5a1a945b168a03fa"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/287608.png",
+   "path": "data/sources/uvh-26/val/000/287608.png",
+   "bytes": 3674696,
+   "sha256": "3140468349cc4718f303d08d5388a24d33828c05b33ca0e361070d8d9795a4c8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/288775.png",
+   "path": "data/sources/uvh-26/val/000/288775.png",
+   "bytes": 3745574,
+   "sha256": "62ab6006407a525f1329abafd4a565c7e368191a17ba5706ced626eb1724d069"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/292005.png",
+   "path": "data/sources/uvh-26/val/000/292005.png",
+   "bytes": 3796714,
+   "sha256": "b2a964739008a79fbd720581f398bd56709e1203200e09bd71eff2db6a64feb4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/293385.png",
+   "path": "data/sources/uvh-26/val/000/293385.png",
+   "bytes": 4176478,
+   "sha256": "d2b99795ce0eb7bcb6b4f15e1cfb7e85bcb1dd1bba322caf3b6d269d234aa84c"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/294936.png",
+   "path": "data/sources/uvh-26/val/000/294936.png",
+   "bytes": 2734773,
+   "sha256": "a920146897101ec93b5c7127b6bd20fb2eb6b2a1e04ddb645f27c23166904042"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/302132.png",
+   "path": "data/sources/uvh-26/val/000/302132.png",
+   "bytes": 2827110,
+   "sha256": "a371064aa2397b3babef0c1034ca36f20fa8b20cbe85de9d6a1a8d2fcf4adade"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/308894.png",
+   "path": "data/sources/uvh-26/val/000/308894.png",
+   "bytes": 3208396,
+   "sha256": "5ed7ad3e902ea4a3b24dd4b248fa0c87b547c096e22899e676138dfa935f6fdc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/31053.png",
+   "path": "data/sources/uvh-26/val/000/31053.png",
+   "bytes": 3464518,
+   "sha256": "a9771351917a030fc66a15ca22b79f3d2239d2ba970c8e5900a48d8ebaa85382"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/323658.png",
+   "path": "data/sources/uvh-26/val/000/323658.png",
+   "bytes": 3133105,
+   "sha256": "fac2516ff4e9628fd98c8de262231723dad9376c76847befaf1c3cc6babb0197"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/327414.png",
+   "path": "data/sources/uvh-26/val/000/327414.png",
+   "bytes": 3314771,
+   "sha256": "c3b0c5401eda0a46d0b6b6f836accd5dd989449d95b6573ab941c06289133373"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/331639.png",
+   "path": "data/sources/uvh-26/val/000/331639.png",
+   "bytes": 3877722,
+   "sha256": "228d1d890845be9177f1b5c4ceaf24f74a817db4219b66487a04258abacf646c"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/333327.png",
+   "path": "data/sources/uvh-26/val/000/333327.png",
+   "bytes": 3548921,
+   "sha256": "c28745db953cf55b9e36d8029c70ba811f28616d3d411a3a01935843e2c0dfdc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/334805.png",
+   "path": "data/sources/uvh-26/val/000/334805.png",
+   "bytes": 4531976,
+   "sha256": "074c323621db7681893da3f93a922e9b85482c242ebb7830be1b4cc76fa59002"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/338101.png",
+   "path": "data/sources/uvh-26/val/000/338101.png",
+   "bytes": 2270183,
+   "sha256": "d2a8fd649af19eb97885452abcf0d675384fbbc20e574c655a188dc4c85463fc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/342490.png",
+   "path": "data/sources/uvh-26/val/000/342490.png",
+   "bytes": 2625598,
+   "sha256": "9c93e62d7e646be7b1fe02e10866ac0054408750f726a551d62e438c6a74e183"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/345645.png",
+   "path": "data/sources/uvh-26/val/000/345645.png",
+   "bytes": 3436772,
+   "sha256": "9e8109f880eef82c5ae44cab36732efdafd881935f66c047ee4424043f5381b5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/36290.png",
+   "path": "data/sources/uvh-26/val/000/36290.png",
+   "bytes": 3532939,
+   "sha256": "f1275a2f0a79351775383550317f543744a89368437cbeb9c1decbdff546d5be"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/370815.png",
+   "path": "data/sources/uvh-26/val/000/370815.png",
+   "bytes": 3983190,
+   "sha256": "53842f3cf980785ad7d02a21745b435b29bef1902779f838f362ddff175a779d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/391724.png",
+   "path": "data/sources/uvh-26/val/000/391724.png",
+   "bytes": 4322445,
+   "sha256": "70b819b8cf826564c6b87432e7e314c80a330f426e8a9e8ae3cc73767e13de86"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/395486.png",
+   "path": "data/sources/uvh-26/val/000/395486.png",
+   "bytes": 3952291,
+   "sha256": "6873eae4a5af4e55308118300432c2f0799c8a9f99928ae7b5ff518f37c62caf"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/397627.png",
+   "path": "data/sources/uvh-26/val/000/397627.png",
+   "bytes": 3736087,
+   "sha256": "753e9aca54271c3afb9a5d62653cc5454f9b50f04aac928873f556d47ab948dc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/425001.png",
+   "path": "data/sources/uvh-26/val/000/425001.png",
+   "bytes": 3367194,
+   "sha256": "f026ac2effd10ffa57dfe977a6fbf9e7c138f3401c0ca948fc795496b23853cb"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/425242.png",
+   "path": "data/sources/uvh-26/val/000/425242.png",
+   "bytes": 2714109,
+   "sha256": "bd14db4bd3bef3555be0150f25ba200198c044c46eb8ccd246cc29922dbba40e"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/432658.png",
+   "path": "data/sources/uvh-26/val/000/432658.png",
+   "bytes": 3734255,
+   "sha256": "24ba09f7d71d8b9bee7a14922b71a4968704cf7a3a7afaf8a017e67692222bd7"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/450493.png",
+   "path": "data/sources/uvh-26/val/000/450493.png",
+   "bytes": 4052722,
+   "sha256": "627eaa1fa1c01b7ecfb0cbef63ccfb5d69b0057933732766c9e1cbcf29fd907e"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/455886.png",
+   "path": "data/sources/uvh-26/val/000/455886.png",
+   "bytes": 2354414,
+   "sha256": "f0d4759b837bc01d3fdfb49951e8d2764c9419f39f259c09ff66063e076e8bfe"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/460193.png",
+   "path": "data/sources/uvh-26/val/000/460193.png",
+   "bytes": 3044013,
+   "sha256": "14c78a92a314bc057410750e5c21c105f598e6767e0e33ddac39dfa1a6aed951"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/469983.png",
+   "path": "data/sources/uvh-26/val/000/469983.png",
+   "bytes": 4275599,
+   "sha256": "20b063bb262b2e7439af44e9940401c3b4ba22cfec53bb12d46551d1038ed1c4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/47179.png",
+   "path": "data/sources/uvh-26/val/000/47179.png",
+   "bytes": 3167271,
+   "sha256": "dc4570bbef541ba807703b10ae562d2ad7ca4516bc26ad0ec6b4bdeca8a5d99d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/473109.png",
+   "path": "data/sources/uvh-26/val/000/473109.png",
+   "bytes": 3696318,
+   "sha256": "eddc99040e06c065dc6af83c9b5fb22135a9c15759e4cbeee40effd23ccf41f4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/480051.png",
+   "path": "data/sources/uvh-26/val/000/480051.png",
+   "bytes": 3984530,
+   "sha256": "6b611676777019a42313b1efbda8199676cc275d215a7a4a57594ad2b2359440"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/484352.png",
+   "path": "data/sources/uvh-26/val/000/484352.png",
+   "bytes": 3226466,
+   "sha256": "f6fc2bd25121509d547d9db88160ab9eba787de6db11aec78113fdf116afa8bc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/484384.png",
+   "path": "data/sources/uvh-26/val/000/484384.png",
+   "bytes": 3115350,
+   "sha256": "d1b930d4ba8c7700ccd865d757a1e53e48073fec80fb59eb0fc19ac031b6fdfa"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/484431.png",
+   "path": "data/sources/uvh-26/val/000/484431.png",
+   "bytes": 3518303,
+   "sha256": "416ab00ba794f40f5099b9f66f18c5b9477a3db621c37f4acdb63d5f3b2f4d22"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/485297.png",
+   "path": "data/sources/uvh-26/val/000/485297.png",
+   "bytes": 3849606,
+   "sha256": "2018ca35fd55cacd2025828981d59fdd55a210d287be2b3ca4c46961358b8436"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/486004.png",
+   "path": "data/sources/uvh-26/val/000/486004.png",
+   "bytes": 3217020,
+   "sha256": "a093bdba7ae7f79623c1ad02927512ddfdbc26226d26c7e913705b71092064e8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/491824.png",
+   "path": "data/sources/uvh-26/val/000/491824.png",
+   "bytes": 4204403,
+   "sha256": "d55741a21beaf50dce55099dbad2065910292af3de301de84c5022fd05dcdf14"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/501809.png",
+   "path": "data/sources/uvh-26/val/000/501809.png",
+   "bytes": 3541131,
+   "sha256": "5ff2b9537ee008742581652e61adb000322da0294f324da505aee3e6113c1c63"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/503809.png",
+   "path": "data/sources/uvh-26/val/000/503809.png",
+   "bytes": 3470524,
+   "sha256": "d5be109d6248c4622c7ef136fd382869446fd7699389fe40e171767c144e39fa"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/508042.png",
+   "path": "data/sources/uvh-26/val/000/508042.png",
+   "bytes": 3211755,
+   "sha256": "e453da345ccc39782c092762214d08f89dbb7361a2b6b9e3de275e961999a722"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/510157.png",
+   "path": "data/sources/uvh-26/val/000/510157.png",
+   "bytes": 4065634,
+   "sha256": "2fd2cab0eea6f3dcedabcd9259700dc396d22f46a54f785101130621dc7a5bba"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/510519.png",
+   "path": "data/sources/uvh-26/val/000/510519.png",
+   "bytes": 3839647,
+   "sha256": "a51d00b90c43266a36d4aba7ffa559f11f7ed8f325e15062a304abb1fee7b372"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/513125.png",
+   "path": "data/sources/uvh-26/val/000/513125.png",
+   "bytes": 2911901,
+   "sha256": "8dda9a62a1333fc109614cff3bb9b3006bcb77a8a7c841b18843d9a757e76c44"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/514542.png",
+   "path": "data/sources/uvh-26/val/000/514542.png",
+   "bytes": 3836390,
+   "sha256": "fc0e841a899ea60132ab820c6a36d0c37003aeb6bf848f371141d586551701aa"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/517554.png",
+   "path": "data/sources/uvh-26/val/000/517554.png",
+   "bytes": 2824774,
+   "sha256": "be9f704b481a43945dc6710eb11e6a0a69023ae28908e8ab22de051c4a2d04c1"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/523123.png",
+   "path": "data/sources/uvh-26/val/000/523123.png",
+   "bytes": 2656650,
+   "sha256": "ba05b9950a4d0cbc8c2bfb674d144c8b25b98a8fbdf85ca0d3ba0edce26ae118"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/523268.png",
+   "path": "data/sources/uvh-26/val/000/523268.png",
+   "bytes": 2575239,
+   "sha256": "e795a781a869d0df4ae29ba17fb9d4b52ff535f95cc99e78b0e658a6babb0abb"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/526179.png",
+   "path": "data/sources/uvh-26/val/000/526179.png",
+   "bytes": 3062244,
+   "sha256": "ba1380d3ca9a65a01a75138dd9431306c841585081fd6519e39671107d3fc429"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/5268.png",
+   "path": "data/sources/uvh-26/val/000/5268.png",
+   "bytes": 3126115,
+   "sha256": "01b55103eea3e5784dc59addb1ddfe162b9f5f200f32df89b15bdd372391ec3d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/535824.png",
+   "path": "data/sources/uvh-26/val/000/535824.png",
+   "bytes": 3297359,
+   "sha256": "267f5995e94aae79abd7904f69b200f09238e2b46e79b93cd56223e3272b8e35"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/538883.png",
+   "path": "data/sources/uvh-26/val/000/538883.png",
+   "bytes": 2559171,
+   "sha256": "b19777977f9cd37af629089dab7313ae88f2c3bb002e107d054b130a2b1db143"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/546400.png",
+   "path": "data/sources/uvh-26/val/000/546400.png",
+   "bytes": 3214525,
+   "sha256": "cdecf30fed575aa6a706e2a805c654d125ed7d1753fe88b8bc9d446839e4b47f"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/552751.png",
+   "path": "data/sources/uvh-26/val/000/552751.png",
+   "bytes": 3015086,
+   "sha256": "43ddb36a206c5bb54c8764ef6b789f49d104c348557f1c644d1c022f4d206d39"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/557077.png",
+   "path": "data/sources/uvh-26/val/000/557077.png",
+   "bytes": 3204850,
+   "sha256": "f15d042ad858b214cb06fe0b5208fecc252b519c0c304a8e0f0d4ba4202e9131"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/558298.png",
+   "path": "data/sources/uvh-26/val/000/558298.png",
+   "bytes": 3289486,
+   "sha256": "1073de02325548565d277337a222b6472631df0dc05d05112e604accf77c1a54"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/564060.png",
+   "path": "data/sources/uvh-26/val/000/564060.png",
+   "bytes": 3249932,
+   "sha256": "e1bc011483195afb7cd952c3d2e8544115a43753109e02636caeb2b0b524a3b2"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/564723.png",
+   "path": "data/sources/uvh-26/val/000/564723.png",
+   "bytes": 3557853,
+   "sha256": "f54c9220be2e57a2aa2c48fa89e4260a8e320cc18ff44df27456838a99a0d7db"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/566670.png",
+   "path": "data/sources/uvh-26/val/000/566670.png",
+   "bytes": 4181070,
+   "sha256": "86832abdd5176943c3a82bac497799db9e25c7941e4e1f7fe9f2108ad4df7afc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/570054.png",
+   "path": "data/sources/uvh-26/val/000/570054.png",
+   "bytes": 3267909,
+   "sha256": "a09185d1e45745b2e6870406a79e66042d54beb33e0a75c633c87a99f6de0496"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/57417.png",
+   "path": "data/sources/uvh-26/val/000/57417.png",
+   "bytes": 3429043,
+   "sha256": "f4ff0ea90274cd8ba9b2470d211018ba8eb3c621a1e6e5b109d9ca8a6ebd7fe8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/574909.png",
+   "path": "data/sources/uvh-26/val/000/574909.png",
+   "bytes": 3601901,
+   "sha256": "0d28473d7674b038fcca7aca5549ab852363425c7fc9593cbe9ab562a5818d1d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/576002.png",
+   "path": "data/sources/uvh-26/val/000/576002.png",
+   "bytes": 3785647,
+   "sha256": "70e80c813c2c9bee0e79d8328e9b6c67b63adac212759927c306b445c9ea16d0"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/576091.png",
+   "path": "data/sources/uvh-26/val/000/576091.png",
+   "bytes": 3762482,
+   "sha256": "0a01f9d7352594d296aa7d6067cf58f502bc6ff122f8c883e02b2f6cc844dca1"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/576965.png",
+   "path": "data/sources/uvh-26/val/000/576965.png",
+   "bytes": 1733651,
+   "sha256": "c58d2599e72d7952802eb6d84b2398e295df25e187040b2ef97cc06d8da34ba1"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/580760.png",
+   "path": "data/sources/uvh-26/val/000/580760.png",
+   "bytes": 3481336,
+   "sha256": "4509310f2a8ade2d9795603957ae406ffaf51e4fb395b8d85e1d80631ca60b07"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/583838.png",
+   "path": "data/sources/uvh-26/val/000/583838.png",
+   "bytes": 3102971,
+   "sha256": "40a26a61552099a0bcf6c4ab214d9e64d005a38fd1ec91dd5bce16f6cb48177f"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/585942.png",
+   "path": "data/sources/uvh-26/val/000/585942.png",
+   "bytes": 3270665,
+   "sha256": "51b7f1401254c309ba7ab17b7a0abbe3b303b5d470366f176de3cc845a1a31be"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/590423.png",
+   "path": "data/sources/uvh-26/val/000/590423.png",
+   "bytes": 3525635,
+   "sha256": "1cd4132737cb2585bf0d2816fd750ab58ef95cbc38ce7396f810d4397ea5cbba"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/591229.png",
+   "path": "data/sources/uvh-26/val/000/591229.png",
+   "bytes": 3987851,
+   "sha256": "234d8b07cd983ac2174a6b9c0c3dbcd9c6f895c087fb888b889f41eb91bff658"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/59192.png",
+   "path": "data/sources/uvh-26/val/000/59192.png",
+   "bytes": 3172646,
+   "sha256": "4f84f07b98f3d5130905161b91711d2576fc3274a99e2849bb757cebd44c689a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/591991.png",
+   "path": "data/sources/uvh-26/val/000/591991.png",
+   "bytes": 3516855,
+   "sha256": "3ec46519728197a6227581ef00e6145d02e59c3ba86a63f1347d55c20e23893b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/605525.png",
+   "path": "data/sources/uvh-26/val/000/605525.png",
+   "bytes": 3553949,
+   "sha256": "57c223593f4d98d03ca4c816b6b71714e5c4c5c2de52ddb103ba3ef5c2e01215"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/62650.png",
+   "path": "data/sources/uvh-26/val/000/62650.png",
+   "bytes": 3343707,
+   "sha256": "51b1d821dcf856e5b8c20a2c2e801914d0a42084d6e50a861f6b2e16842cb4a9"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/630535.png",
+   "path": "data/sources/uvh-26/val/000/630535.png",
+   "bytes": 3038973,
+   "sha256": "4faa34285734a2e0d812340925324eb09b2327ec74c6ad8ff15fe5a244991cd6"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/66834.png",
+   "path": "data/sources/uvh-26/val/000/66834.png",
+   "bytes": 3427678,
+   "sha256": "d088e52cfa6e93c05a08b70e3366fb0e9dba16ce4250984c893105407ef3dc47"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/673396.png",
+   "path": "data/sources/uvh-26/val/000/673396.png",
+   "bytes": 3848365,
+   "sha256": "c96b3bcba725cd175941d61b923d2cba3f0d3f17a79cb2595c5c0fa5b5518c9a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/678453.png",
+   "path": "data/sources/uvh-26/val/000/678453.png",
+   "bytes": 2576315,
+   "sha256": "ea0bff6504d148875366e8a9b69ad70a242457f33359b767068c233550a7b2f3"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/679059.png",
+   "path": "data/sources/uvh-26/val/000/679059.png",
+   "bytes": 3388872,
+   "sha256": "5346b108b3c68424dbccf3ac7e9ffd662671504dd90c795a8e0ab36eb1076f6a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/681933.png",
+   "path": "data/sources/uvh-26/val/000/681933.png",
+   "bytes": 3811428,
+   "sha256": "b513cbbd36bad4202b9f40875d1b6a05e9a90ccd7cb9209b61637e16bdbb493a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/686332.png",
+   "path": "data/sources/uvh-26/val/000/686332.png",
+   "bytes": 2577017,
+   "sha256": "93c26ffe155e3b3f5b5ba70128eaca6c04100517a5c2d26cfd5ac8aad8e47d78"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/695356.png",
+   "path": "data/sources/uvh-26/val/000/695356.png",
+   "bytes": 4223253,
+   "sha256": "e4aa1dbb16337fb3ee2623e4fcf7fde39ca98eaa21b800117718c066193159c8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/703070.png",
+   "path": "data/sources/uvh-26/val/000/703070.png",
+   "bytes": 2955376,
+   "sha256": "da7a692cd3d36569e45153610af75fb444de83fcac95538b28954f1c327a6b46"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/703355.png",
+   "path": "data/sources/uvh-26/val/000/703355.png",
+   "bytes": 3435578,
+   "sha256": "cae3e41c53b67f000eba3e480902e38b0b549f5221b962630d2d91da2c35d02d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/705965.png",
+   "path": "data/sources/uvh-26/val/000/705965.png",
+   "bytes": 2833436,
+   "sha256": "90592a370daac5041a70df41435bb7207b882038ecb02f761bde714e23963d9d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/711135.png",
+   "path": "data/sources/uvh-26/val/000/711135.png",
+   "bytes": 2927886,
+   "sha256": "899a4ae7366a9012b4f305623c5e29d9cf634a3e07c43a2dbd71dd0265b5354b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/714535.png",
+   "path": "data/sources/uvh-26/val/000/714535.png",
+   "bytes": 3161038,
+   "sha256": "d00a01ba5685e6663234a7d96191f033d63c66b7e674785a14703aadcc29d3bc"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/717211.png",
+   "path": "data/sources/uvh-26/val/000/717211.png",
+   "bytes": 2862627,
+   "sha256": "51c01b982775f2f4dd6912ef2b1051c943f794b42b4f3bfa0ae350697af8b1d8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/720311.png",
+   "path": "data/sources/uvh-26/val/000/720311.png",
+   "bytes": 3976489,
+   "sha256": "be047ff4c6641e1dceff7fd43a07720effa9e2ecc4d0a02af5805eab2e928a34"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/735314.png",
+   "path": "data/sources/uvh-26/val/000/735314.png",
+   "bytes": 2941305,
+   "sha256": "86dc7c9e21b1545b146e666e46690ff425bab018d1b0a5406217a8ea80bb856f"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/738773.png",
+   "path": "data/sources/uvh-26/val/000/738773.png",
+   "bytes": 3072059,
+   "sha256": "50e645800cbf98dbfe4de25cd6497b71d9de2aabf5635fee755c102e3f881993"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/740550.png",
+   "path": "data/sources/uvh-26/val/000/740550.png",
+   "bytes": 3551927,
+   "sha256": "3c404f6826950c0cfeb8af9158256cc719557c345735f334bbd8f509dbc5bfb6"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/743250.png",
+   "path": "data/sources/uvh-26/val/000/743250.png",
+   "bytes": 3451695,
+   "sha256": "fe01f6c4f6a4d7633860212ce5aff2e49f5cdd500cc57f950e4bc7cf50e5c01a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/745895.png",
+   "path": "data/sources/uvh-26/val/000/745895.png",
+   "bytes": 3933781,
+   "sha256": "698fa59c7adf83b07da918a309ee8151a8406a27e6e8a89267de82346fc5e6ca"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/747498.png",
+   "path": "data/sources/uvh-26/val/000/747498.png",
+   "bytes": 3238302,
+   "sha256": "85c09369086ffabb5c4970ec0925e6e200856d4198378633ee2b823b9984a58a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/754223.png",
+   "path": "data/sources/uvh-26/val/000/754223.png",
+   "bytes": 4063571,
+   "sha256": "7de7bc3d57e22aa4df76454d63db6989b426957aeb9eaaefa94bf7b941198aed"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/756086.png",
+   "path": "data/sources/uvh-26/val/000/756086.png",
+   "bytes": 3480632,
+   "sha256": "b5810b2df44b20d44b459944aa738e37df90390d8fc9ca55a750eba574c26d35"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/761596.png",
+   "path": "data/sources/uvh-26/val/000/761596.png",
+   "bytes": 3752777,
+   "sha256": "0a67e53d0107ee700f1e522835a83eadbac5abf2fe7fa21bd65bf68cfcb45f07"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/76194.png",
+   "path": "data/sources/uvh-26/val/000/76194.png",
+   "bytes": 3430916,
+   "sha256": "bf15fbd84aacce8f6c946bf8335b3d90c6f64cafa882115ca247e6c053c51b27"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/76552.png",
+   "path": "data/sources/uvh-26/val/000/76552.png",
+   "bytes": 4203417,
+   "sha256": "9e8be722fc32c09af0de2e82068a223aca506896036bcce0f9e8635a3029fd26"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/767942.png",
+   "path": "data/sources/uvh-26/val/000/767942.png",
+   "bytes": 3663208,
+   "sha256": "a77c1fa89da6cc466f07e99594feccdb02b8c3dfa460f8f7aa38e119d95b254b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/768522.png",
+   "path": "data/sources/uvh-26/val/000/768522.png",
+   "bytes": 2704333,
+   "sha256": "431312033235f67148db29953f71a7d25ef30c4cf3b27375d79c14146712fb20"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/773159.png",
+   "path": "data/sources/uvh-26/val/000/773159.png",
+   "bytes": 3670195,
+   "sha256": "bf9f33f663b1f724fb029abe6e49de95e27ff1b4471685eafe9e80c02dace474"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/781746.png",
+   "path": "data/sources/uvh-26/val/000/781746.png",
+   "bytes": 3340259,
+   "sha256": "867bd36f36fa6fc0fff9d5bfce03ae1db4d57b89f08b6e9c98515e0d60f30497"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/782105.png",
+   "path": "data/sources/uvh-26/val/000/782105.png",
+   "bytes": 2789217,
+   "sha256": "3109a4c09bb24c1b25097a6e72949e26f7225a132368dd1cc3a722235f4739e8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/790065.png",
+   "path": "data/sources/uvh-26/val/000/790065.png",
+   "bytes": 3792289,
+   "sha256": "b17f7d0288bf4a4937a7326d075765606fca153689cec12a5801e0b18f2a37a5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/795084.png",
+   "path": "data/sources/uvh-26/val/000/795084.png",
+   "bytes": 2726026,
+   "sha256": "116d6a4cc05ec96e07dabc3ba3c4c3458234da2b8b4cd3fba4eaeb59ecee7bc4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/797738.png",
+   "path": "data/sources/uvh-26/val/000/797738.png",
+   "bytes": 2476854,
+   "sha256": "5bfc5333f0500abe7815051522c971703e5f9649a86e7a5b95a98aaf27cd4ba4"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/80005.png",
+   "path": "data/sources/uvh-26/val/000/80005.png",
+   "bytes": 3928566,
+   "sha256": "e2da9e547873e87e59136ec193eed7f865585625c7082741fa68095eb682bac5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/801302.png",
+   "path": "data/sources/uvh-26/val/000/801302.png",
+   "bytes": 3865274,
+   "sha256": "36b1d54cc7a5050318a96d5dac0b99c2e566d21c5a36bd278d30378d12a9941d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/812376.png",
+   "path": "data/sources/uvh-26/val/000/812376.png",
+   "bytes": 2656660,
+   "sha256": "ed02f4dc12de381656fee9d580db6f9883083e3a02249e833d728470a0bc83f3"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/821247.png",
+   "path": "data/sources/uvh-26/val/000/821247.png",
+   "bytes": 3309628,
+   "sha256": "bebd091290a7332620d1d34cf1a0730a93a7e4bf81bba4f47de251b06ea02b5d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/826968.png",
+   "path": "data/sources/uvh-26/val/000/826968.png",
+   "bytes": 3443285,
+   "sha256": "eaca7ed9c20a5afbb9446fe1224b0f1c48a308db3714a463ec682f0e6f3bd044"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/82717.png",
+   "path": "data/sources/uvh-26/val/000/82717.png",
+   "bytes": 3422888,
+   "sha256": "de984d74984ead6215476e497cf3970e179c286af4db81d20f1427ec9707f2c8"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/827377.png",
+   "path": "data/sources/uvh-26/val/000/827377.png",
+   "bytes": 3472606,
+   "sha256": "1472ba37a185c2f674c63db22f10a1746a04c5f85f3a1c7f8a1895b99b27bd5d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/835991.png",
+   "path": "data/sources/uvh-26/val/000/835991.png",
+   "bytes": 3895196,
+   "sha256": "4c9c49f07907925b22e67e3acc80b30e9013bc78ab16bd7e4287c32408c8fb84"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/837008.png",
+   "path": "data/sources/uvh-26/val/000/837008.png",
+   "bytes": 3523488,
+   "sha256": "409e8e9cbf9da965d4830a9a170b9b491f352a5854664c75cde944685f965b75"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/837724.png",
+   "path": "data/sources/uvh-26/val/000/837724.png",
+   "bytes": 2663082,
+   "sha256": "e2ebf91a26c5719eeb2b53ab5a56c20799b2bb1c5a0f22722cb7ab39c1a92dfb"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/83804.png",
+   "path": "data/sources/uvh-26/val/000/83804.png",
+   "bytes": 4103522,
+   "sha256": "49252b5206b7cd23b272e13a9ce9ea62fe1ade1aa4859c08efbfd0ab8b631d35"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/839055.png",
+   "path": "data/sources/uvh-26/val/000/839055.png",
+   "bytes": 3273789,
+   "sha256": "8e13b260c5a7155ff16c30ed290e0f9bdac1b8cabee985f9e49a74fadf32f142"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/845722.png",
+   "path": "data/sources/uvh-26/val/000/845722.png",
+   "bytes": 2554306,
+   "sha256": "38881010e72055173ca05603853795b1c50eea429a13fb29606ba9e82da0adee"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/858355.png",
+   "path": "data/sources/uvh-26/val/000/858355.png",
+   "bytes": 3449944,
+   "sha256": "37723422a126977af142b04805fe46ca18e362c9b3d5e63dd3554cc53523cde9"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/864423.png",
+   "path": "data/sources/uvh-26/val/000/864423.png",
+   "bytes": 3533989,
+   "sha256": "a3606b0fd55c8a09785e407368d0b5701829cd39d833761a59bc30037ca7095b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/877698.png",
+   "path": "data/sources/uvh-26/val/000/877698.png",
+   "bytes": 3508921,
+   "sha256": "26d1c996d19234e9657c2d033434263dfa8f46df388121df6ab842f91788ca77"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/879647.png",
+   "path": "data/sources/uvh-26/val/000/879647.png",
+   "bytes": 2424953,
+   "sha256": "623830620b7b340f10c16eb44268bee1f133a7c27a2cc77b19621e446ad966f7"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/879914.png",
+   "path": "data/sources/uvh-26/val/000/879914.png",
+   "bytes": 3007253,
+   "sha256": "e870f5d15a081cec55b51f30f7bc7c0b1617df913deee9987422435e5ea605aa"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/880384.png",
+   "path": "data/sources/uvh-26/val/000/880384.png",
+   "bytes": 3882199,
+   "sha256": "8dcf856f024d54f7a7ba44d101d07608517dd613e97ca7ad5e52baebbe80a17b"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/880602.png",
+   "path": "data/sources/uvh-26/val/000/880602.png",
+   "bytes": 3068121,
+   "sha256": "eeceb3d828a5a043fdd87418a204f108b68ae4b45f2bf25ea7945994ccd812f5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/880865.png",
+   "path": "data/sources/uvh-26/val/000/880865.png",
+   "bytes": 3639504,
+   "sha256": "7424a5b2269db59297e34a030fa6fdd18ff1a6c5cdacc24acfab76df415ae605"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/883307.png",
+   "path": "data/sources/uvh-26/val/000/883307.png",
+   "bytes": 3733802,
+   "sha256": "2401a2072480536750d4ef30e38a67f71393ee4739610dc7e99cc815c713e60f"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/890328.png",
+   "path": "data/sources/uvh-26/val/000/890328.png",
+   "bytes": 3205261,
+   "sha256": "65617a751c526e14775dc65071e9fba8ef9bce87d53f78a25321772231f2f483"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/896420.png",
+   "path": "data/sources/uvh-26/val/000/896420.png",
+   "bytes": 3956268,
+   "sha256": "9b8bfdc52f70f3bcbcacb01269efda35cd08d811ed71797bbf9bc2b88600cc84"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/896494.png",
+   "path": "data/sources/uvh-26/val/000/896494.png",
+   "bytes": 3635328,
+   "sha256": "e7bc50548c2890f404f49398f97ffc39a9eadbbf196da5c95803fae52ca42388"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/896548.png",
+   "path": "data/sources/uvh-26/val/000/896548.png",
+   "bytes": 2860333,
+   "sha256": "bb21a55ded3528664158c5e7659b4c6210ba99b515f4c1f920a7bb752f5b78b6"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/897698.png",
+   "path": "data/sources/uvh-26/val/000/897698.png",
+   "bytes": 3835942,
+   "sha256": "d5822af605e8c08be1ccc2ed69130830bc5822858e230a7ba8688a39b9005e02"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/903992.png",
+   "path": "data/sources/uvh-26/val/000/903992.png",
+   "bytes": 3902062,
+   "sha256": "972ef6540ba9ca7a4791094d18ba35d6e90009cde0907e137420da01257ecc6f"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/913701.png",
+   "path": "data/sources/uvh-26/val/000/913701.png",
+   "bytes": 3558220,
+   "sha256": "d8204d32bd75394d316c62526de85ec87b0c0b461c3aef548728da3af4867170"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/915602.png",
+   "path": "data/sources/uvh-26/val/000/915602.png",
+   "bytes": 3087455,
+   "sha256": "c3338eb6323703eeb56b5d36b896b4c2b8f9e72004144893c75a9d655efca322"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/920152.png",
+   "path": "data/sources/uvh-26/val/000/920152.png",
+   "bytes": 1752180,
+   "sha256": "f0c60a818c67c51dbaa2ed0a86e32b5ab2abffada3ac6ba521e3b960021f1f2a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/920847.png",
+   "path": "data/sources/uvh-26/val/000/920847.png",
+   "bytes": 3295203,
+   "sha256": "e58e4cb078f587ba1dd8092d833a85cfb7d9e07fca3d7b61804c8b60892d9250"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/927425.png",
+   "path": "data/sources/uvh-26/val/000/927425.png",
+   "bytes": 2866491,
+   "sha256": "6ca8edab8d671a72a0da38f879c7e82a5084093c1400c94eb9420b3b76ed1252"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/933350.png",
+   "path": "data/sources/uvh-26/val/000/933350.png",
+   "bytes": 4056359,
+   "sha256": "61ec807263f96768d61c9359dd9b2bdcbbbda595e38361a02b7f7d2de102ce12"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/934030.png",
+   "path": "data/sources/uvh-26/val/000/934030.png",
+   "bytes": 2405341,
+   "sha256": "5b3f529c856c9f5ba5865c448118473214355a9fd4435cea5fe31ec61d6c0118"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/940043.png",
+   "path": "data/sources/uvh-26/val/000/940043.png",
+   "bytes": 3177151,
+   "sha256": "2d3ec197d3f47e0e1c3cc9f631d54c6653f95825d940b7870091762e2b09c911"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/940409.png",
+   "path": "data/sources/uvh-26/val/000/940409.png",
+   "bytes": 3387756,
+   "sha256": "977aa20de36c29148f39d86823c7ed5de2fb5040333bee08ea13520df8c0119e"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/000/943591.png",
+   "path": "data/sources/uvh-26/val/000/943591.png",
+   "bytes": 3818748,
+   "sha256": "185849fda4b63ef7d0cf31abd8fe4c296e97aee6d95ddac55e61b938b5b1a454"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/955881.png",
+   "path": "data/sources/uvh-26/val/001/955881.png",
+   "bytes": 3013478,
+   "sha256": "98944045681107303c242e1568e6dacd745e0599d75640edce9e438454b78098"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/958071.png",
+   "path": "data/sources/uvh-26/val/001/958071.png",
+   "bytes": 3123743,
+   "sha256": "fc597d3ed0c01a22e21eec60aad37944b06c44a4fed495e744436ff1b82b035c"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/959190.png",
+   "path": "data/sources/uvh-26/val/001/959190.png",
+   "bytes": 2292853,
+   "sha256": "67fe33fec0156087c7e7db0b4de16eb69fd91f7c8524b74c44d08c90486f48a5"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/96883.png",
+   "path": "data/sources/uvh-26/val/001/96883.png",
+   "bytes": 3850320,
+   "sha256": "7238c021c54c2b5586702c651825a829904e9c55624d21c8fe8ce06e9d792720"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/971567.png",
+   "path": "data/sources/uvh-26/val/001/971567.png",
+   "bytes": 3486729,
+   "sha256": "71326fa4745a47705f4975ab955a801194fa11cf46607f1a1e76f394634c46f1"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/976251.png",
+   "path": "data/sources/uvh-26/val/001/976251.png",
+   "bytes": 3545065,
+   "sha256": "b8b4686dec31a283fb017a187f13598c9ae9e78a53c8b839da5380c0487a117d"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/985582.png",
+   "path": "data/sources/uvh-26/val/001/985582.png",
+   "bytes": 4189311,
+   "sha256": "fb268ab86659e48a4b57ea56f5a949f6dec9ac915d3361fb6c996af56e223a68"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/985964.png",
+   "path": "data/sources/uvh-26/val/001/985964.png",
+   "bytes": 3772761,
+   "sha256": "6a208aaa29ca31f0a681eb2a4c79d0464bdc0d09a19f5619f2b80b57c3209f0a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/98968.png",
+   "path": "data/sources/uvh-26/val/001/98968.png",
+   "bytes": 3236551,
+   "sha256": "e5af78be01d86d7d8fd2bd9462933986efcd44f863ea52400331f35ac7e49f64"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/data/001/998135.png",
+   "path": "data/sources/uvh-26/val/001/998135.png",
+   "bytes": 3533335,
+   "sha256": "34ab97a296e7aea53334e321193895a7b3d9f1beb3d99136d83b13aa58340851"
+  },
+  {
+   "url": "https://huggingface.co/datasets/iisc-aim/UVH-26/resolve/59f82c57821e8a54dc40bc1f42e83909dbad0b70/UVH-26-Val/UVH-26-MV-Val.json",
+   "path": "data/sources/uvh-26/UVH-26-MV-Val.json",
+   "bytes": 15987269,
+   "sha256": "9d279f48589e653d7749b9636c945a8763b457c067f23ea79def3fa70c8e8ab4"
+  }
+ ]
+}

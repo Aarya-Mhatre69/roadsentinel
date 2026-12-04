@@ -1,0 +1,364 @@
+{
+  "checked_on": "2026-11-29",
+  "sources": [
+    {
+      "id": "uvh-26",
+      "name": "UVH-26 (AIM @ IISc)",
+      "kind": "dataset",
+      "status": "usable",
+      "tier": "A",
+      "use": "Indian vehicle detection from traffic cameras: first benchmark and detector fine-tuning",
+      "licence": "CC-BY-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/iisc-aim/UVH-26",
+      "notes": "26,646 images and 14 vehicle classes per its card; about 90 GB stored, validation images 17.85 GB. Not gated. No helmet or rider classes. Earlier check: captured 06:00-18:00 only. Revision 59f82c57821e8a54dc40bc1f42e83909dbad0b70."
+    },
+    {
+      "id": "uvh-26-sample-v1",
+      "name": "UVH-26 quick sample v1 (200 validation images)",
+      "kind": "dataset",
+      "status": "usable",
+      "tier": "A",
+      "use": "Quick vehicle-detection check. Headline results need the full validation split",
+      "licence": "CC-BY-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/iisc-aim/UVH-26",
+      "notes": "AIM @ IISc. Chosen by a fixed rule recorded in uvh26_sample_v1.json. Real traffic-camera images: may show people and plates; keep out of git.",
+      "files_from": "uvh26_sample_v1.json"
+    },
+    {
+      "id": "bmd-45",
+      "name": "BMD-45 (Bengaluru Mobility Dataset)",
+      "kind": "dataset",
+      "status": "usable",
+      "tier": "A",
+      "use": "Larger Indian traffic-camera vehicle detection set",
+      "licence": "CC-BY-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/iisc-aim/BMD-45",
+      "notes": "Card: 35,792 train and 10,194 validation images, test annotations withheld, 3,679 cameras. About 164 GB stored. Same city and camera network type as UVH-26, so check for overlap before testing a model trained on one against the other."
+    },
+    {
+      "id": "iisc-uvh-26-models",
+      "name": "IISc models trained on UVH-26 (RT-DETRv2)",
+      "kind": "model",
+      "status": "local_only",
+      "tier": "C",
+      "use": "Baseline to compare against on UVH-26 validation images",
+      "licence": "Apache-2.0 tag on the model repository",
+      "evidence": "record",
+      "url": "https://huggingface.co/iisc-aim/UVH-26",
+      "notes": "Local comparison only until each weight file's terms are checked. The model card says the underlying YOLO family is AGPL. The pinned file is RT-DETRv2-S; its checkpoint was very likely chosen using UVH-26 validation. No ONNX file seen.",
+      "files": [
+        {
+          "url": "https://huggingface.co/iisc-aim/UVH-26/resolve/4a22412775adb6f97f22735647afee976b4638a0/weights/RT-DETRv2-S/UVH-26-MV-RT-DETRv2-S.pth",
+          "path": "models/uvh26_rtdetrv2_s/UVH-26-MV-RT-DETRv2-S.pth",
+          "bytes": 322689901,
+          "sha256": "da733d3e3934d5d0c10766ae06f33d0d8e6845902decf507b9ef22e02c854bb1"
+        }
+      ]
+    },
+    {
+      "id": "dfine-s-coco-onnx",
+      "name": "D-FINE small, COCO, ONNX export",
+      "kind": "model",
+      "status": "local_only",
+      "tier": "C",
+      "use": "Current general detector",
+      "licence": "Base model states Apache-2.0; ONNX repository card showed none",
+      "evidence": "record",
+      "url": "https://huggingface.co/onnx-community/dfine_s_coco-ONNX",
+      "notes": "No auto-rickshaw class. Resolve the licence or export our own ONNX from the base model before redistributing.",
+      "files": [
+        {
+          "url": "https://huggingface.co/onnx-community/dfine_s_coco-ONNX/resolve/a3cf03147a9b86c78475139115c8ac142577352d/onnx/model.onnx",
+          "path": "models/dfine_s_coco/model.onnx",
+          "bytes": 41535197,
+          "sha256": "cd8a49a945feda6d28c6304ae8ae85c2759ba1d78a5a83a22c5ce8db82ef7238"
+        }
+      ]
+    },
+    {
+      "id": "commons-banashankari",
+      "name": "Banashankari traffic circle, Bengaluru, 2024 (two clips, by Gpkp)",
+      "kind": "video",
+      "status": "usable",
+      "tier": "A",
+      "use": "Smoke test and demo on real Indian traffic. Not a benchmark: two clips from one place, no labels",
+      "licence": "CC-BY-SA-4.0",
+      "evidence": "record",
+      "url": "https://commons.wikimedia.org/wiki/File:Banashankari_traffic_circle,_Banashankari,_Bangalore_(2024)_01.ogg",
+      "notes": "1080p, 22 s and 29 s. Seen from above a traffic circle with a panning camera, so no use for speed. Many auto-rickshaws in the second clip. Credit the author and license adapted footage under the same terms. May show faces and plates: do not republish without a privacy review.",
+      "files": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Banashankari_traffic_circle%2C_Banashankari%2C_Bangalore_%282024%29_01.ogg",
+          "path": "data/sources/commons-banashankari/clip-01.ogg",
+          "bytes": 41794836,
+          "sha1": "055cacb37abe22de76d886cc3e9e5b07d2c01872"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Banashankari_traffic_circle%2C_Banashankari%2C_Bangalore_%282024%29_02.ogg",
+          "path": "data/sources/commons-banashankari/clip-02.ogg",
+          "bytes": 55237485,
+          "sha1": "0d087beaa37737afef06a03be54f66845df88ba4"
+        }
+      ]
+    },
+    {
+      "id": "commons-hyderabad",
+      "name": "Traffic in Hyderabad (by Oleg Yunakov)",
+      "kind": "video",
+      "status": "usable",
+      "tier": "A",
+      "use": "Higher-resolution smoke test",
+      "licence": "CC-BY-SA-4.0",
+      "evidence": "record",
+      "url": "https://commons.wikimedia.org/wiki/File:Traffic_in_Hyderabad.webm",
+      "notes": "4K, 56 s, about 789 MB. Over the app's 500 MB upload limit. Contents not viewed yet. Same attribution, share-alike and privacy conditions."
+    },
+    {
+      "id": "open-image-models",
+      "name": "open-image-models (plate detectors)",
+      "kind": "model",
+      "status": "local_only",
+      "tier": "C",
+      "use": "Candidate plate detector for a first baseline",
+      "licence": "MIT repository; weight and training-data terms not stated in an earlier check",
+      "evidence": "record",
+      "url": "https://github.com/ankandrew/open-image-models",
+      "notes": "The release publishes no hash, so the sha256 here was recorded from our first download. The model is YOLOv9-based and the original YOLOv9 code is GPL-3.0, so keep to local testing until checked.",
+      "files": [
+        {
+          "url": "https://github.com/ankandrew/open-image-models/releases/download/assets/yolo-v9-t-640-license-plates-end2end.onnx",
+          "path": "models/plates/yolo-v9-t-640-license-plates-end2end.onnx",
+          "bytes": 7835770,
+          "sha256": "c3c1026ca7d0585dd88084d68182dd897113712fa734ae1557ca70174440c076"
+        }
+      ]
+    },
+    {
+      "id": "fast-plate-ocr",
+      "name": "fast-plate-ocr",
+      "kind": "model",
+      "status": "local_only",
+      "tier": "C",
+      "use": "Candidate plate reader for a first baseline; check that it exposes per-character probabilities",
+      "licence": "MIT repository; weight and training-data terms not stated in an earlier check",
+      "evidence": "record",
+      "url": "https://github.com/ankandrew/fast-plate-ocr",
+      "notes": "Its plate config lists no India region. Gives a probability for each of 10 character slots.",
+      "files": [
+        {
+          "url": "https://github.com/ankandrew/fast-plate-ocr/releases/download/arg-plates/cct_s_v2_global.onnx",
+          "path": "models/plates/cct_s_v2_global.onnx",
+          "bytes": 5262230,
+          "sha256": "384bbbd2cea3ef54761d3df70822ef3a349ee1a112aeafddbe0e3ba06bc6e47b"
+        },
+        {
+          "url": "https://github.com/ankandrew/fast-plate-ocr/releases/download/arg-plates/cct_s_v1_global.onnx",
+          "path": "models/plates/cct_s_v1_global.onnx",
+          "bytes": 7623453,
+          "sha256": "5c95b3231fff415b05cb48a3a39fab7c009364c2ee441bef092e0162ab75ea74"
+        },
+        {
+          "url": "https://github.com/ankandrew/fast-plate-ocr/releases/download/arg-plates/cct_xs_v2_global.onnx",
+          "path": "models/plates/cct_xs_v2_global.onnx",
+          "bytes": 3344292,
+          "sha256": "8031afb5fdc6b4d80462c9d542f1284ebd2cfddf5dbacd62609848d7e2855f44"
+        }
+      ]
+    },
+    {
+      "id": "thirdeye-indian-road",
+      "name": "ThirdEye Labs Indian road dataset",
+      "kind": "dataset",
+      "status": "needs_action",
+      "tier": "C",
+      "use": "Night, dusk and rain robustness; auto-rickshaw and rider boxes",
+      "licence": "CC-BY-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/thirdeyelabs/indian-road-dataset",
+      "notes": "A person must sign in to Hugging Face and accept the access conditions. Page: 210 GB, dashcam in Delhi NCR (moving camera), labels machine-generated and not human-verified, so not usable as test truth."
+    },
+    {
+      "id": "idd-aw",
+      "name": "IDD-AW (adverse weather)",
+      "kind": "dataset",
+      "status": "needs_action",
+      "tier": "C",
+      "use": "Rain, fog and low-light robustness",
+      "licence": "Not stated on the dataset pages read; a search summary reports CC-BY-4.0 for the paper",
+      "evidence": "unconfirmed",
+      "url": "https://iddaw.github.io/",
+      "notes": "5,000 image pairs with segmentation labels, driving viewpoint. Confirm data terms with IIIT Hyderabad."
+    },
+    {
+      "id": "helmet-myanmar",
+      "name": "HELMET (Lin and Siebert)",
+      "kind": "dataset",
+      "status": "needs_action",
+      "tier": "C",
+      "use": "Fixed-view motorcycle tracks with rider count, position and helmet use",
+      "licence": "CC-BY-4.0 reported by a search summary",
+      "evidence": "unconfirmed",
+      "url": "https://osf.io/4pwj8/",
+      "notes": "Recorded in Myanmar, not India. The OSF licence service returned a server error on 2026-11-26. Best lead for rider-count work."
+    },
+    {
+      "id": "mendeley-helmet",
+      "name": "Mendeley helmet sets (bmy35m25pw, j82bnw7gsr)",
+      "kind": "dataset",
+      "status": "needs_action",
+      "tier": "C",
+      "use": "Extra helmet examples",
+      "licence": "CC-BY-4.0 reported by a search summary",
+      "evidence": "unconfirmed",
+      "url": "https://data.mendeley.com/datasets/j82bnw7gsr/1",
+      "notes": "Not yet checked at the source. One is reported to cover drivers only."
+    },
+    {
+      "id": "kaggle-indian-plates",
+      "name": "Kaggle 'Indian License Plate Images' (umar1103)",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None for a released model",
+      "licence": "CC-BY-4.0 on its Kaggle record",
+      "evidence": "record",
+      "url": "https://www.kaggle.com/datasets/umar1103/final-licence",
+      "notes": "About 30k images with the plate as the file name, 728 MB. Its description says they come from various sources, including synthetic, real-world and other external sources. The rights to those images cannot be checked."
+    },
+    {
+      "id": "brnocompspeed",
+      "name": "BrnoCompSpeed",
+      "kind": "dataset",
+      "status": "restricted",
+      "tier": "B",
+      "use": "Speed-method experiments against measured speeds",
+      "licence": "Reported non-commercial; sources conflict. No licence detected on GitHub",
+      "evidence": "unconfirmed",
+      "url": "https://github.com/JakubSochor/BrnoCompSpeed",
+      "notes": "Access is requested from the authors. Not Indian. Never train released models on it."
+    },
+    {
+      "id": "witvix-trucks",
+      "name": "Witvix Indian truck plate sample",
+      "kind": "dataset",
+      "status": "restricted",
+      "tier": "B",
+      "use": "Separate experiments only",
+      "licence": "CC-BY-NC-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/witvix/indian-truck-license-plates-sample",
+      "notes": "Non-commercial."
+    },
+    {
+      "id": "datacluster-plates",
+      "name": "DataCluster Labs Indian number plates sample",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None",
+      "licence": "CC-BY-NC-ND-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/Dataclusterlabspvtltd/indian-number-plates-dataset",
+      "notes": "The Hugging Face sample is non-commercial with no derivatives, while the vendor's Kaggle record says CC0. The conflict would need the vendor's written answer."
+    },
+    {
+      "id": "indian-lpr",
+      "name": "Indian Licence Plate Dataset in the wild",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None",
+      "licence": "None detected",
+      "evidence": "record",
+      "url": "https://github.com/sanchit2843/Indian_LPR",
+      "notes": "The authors' README says they cannot make the dataset public because of legal issues."
+    },
+    {
+      "id": "thundarstrom-sets",
+      "name": "thundarstrom helmet and plate datasets (and copies)",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None",
+      "licence": "Tagged CC-BY-4.0",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/thundarstrom/indian-license-plate-detection",
+      "notes": "On 2026-11-26 the two original repositories listed only .gitattributes, README.md and data.yaml: no images. The plate card says it includes DashCop crops, and no licence for DashCop was confirmed. On 2026-11-29 the three text-reading repositories by the same account (OCR corpus, benchmark and synthetic) also held only a description file; the benchmark is described as DashCop crops."
+    },
+    {
+      "id": "ridesafe-400",
+      "name": "RideSafe-400 / DashCop",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None until the authors grant terms; ask them",
+      "licence": "None detected on GitHub",
+      "evidence": "record",
+      "url": "https://github.com/dash-cop/DashCop",
+      "notes": "Closest published match for helmet and triple riding. The Hugging Face address tried on 2026-11-26 required sign-in."
+    },
+    {
+      "id": "kaggle-kedarsai-plates",
+      "name": "Kaggle 'Indian License Plates with Labels' (kedarsai)",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None",
+      "licence": "CC0 on its Kaggle record",
+      "evidence": "record",
+      "url": "https://www.kaggle.com/datasets/kedarsai/indian-license-plates-with-labels",
+      "notes": "Its description says images were downloaded from Google Images and other sets, and labels were partly produced by a model. The uploader cannot grant rights to other people's photos."
+    },
+    {
+      "id": "hf-indian-number-plate-1709",
+      "name": "indian-number-plate (zenitsu09, and a same-size copy)",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None",
+      "licence": "None stated",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/zenitsu09/indian-number-plate",
+      "notes": "1,709 rows with plate text, 5.9 MB. No licence and no description of where the images came from."
+    },
+    {
+      "id": "sonnet-plate-text",
+      "name": "license-plate-text-recognition-full (sonnetechnology)",
+      "kind": "dataset",
+      "status": "blocked",
+      "tier": "C",
+      "use": "None",
+      "licence": "CC-BY-4.0 tag",
+      "evidence": "record",
+      "url": "https://huggingface.co/datasets/sonnetechnology/license-plate-text-recognition-full",
+      "notes": "Not an Indian set as described, and its card says the plate text was produced by a TrOCR model, so it is not truth."
+    },
+    {
+      "id": "mendeley-npds",
+      "name": "Indian Number Plate Dataset NPDS (Mendeley)",
+      "kind": "dataset",
+      "status": "needs_action",
+      "tier": "C",
+      "use": "Possibly plate detection; no use for reading",
+      "licence": "CC-BY-4.0 on its page",
+      "evidence": "record",
+      "url": "https://data.mendeley.com/datasets/sxrnr7hwtk/1",
+      "notes": "19,309 images including augmented copies, with boxes; plate text is not mentioned. The page says images were web-scraped, so rights need checking."
+    },
+    {
+      "id": "ieee-visionplate",
+      "name": "VisionPlate_ANPR (IEEE DataPort)",
+      "kind": "dataset",
+      "status": "needs_action",
+      "tier": "C",
+      "use": "Possible reading data; ask the authors",
+      "licence": "CC-BY-4.0 on its page",
+      "evidence": "record",
+      "url": "https://ieee-dataport.org/documents/visionplateanpr-indian-vehicle-classification-license-plate-detection-and-ocr-dataset",
+      "notes": "Needs an IEEE DataPort subscription. The text mentions plate crops with text; the file heading says cropped character images. Image counts and who took the photos are not stated."
+    }
+  ]
+}

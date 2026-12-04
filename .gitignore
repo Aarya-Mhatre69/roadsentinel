@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+.env
+# Footage, images, weights and case data never go into git
+data/
+models/
+runs/
+*.webm
+*.ogg
+*.ogv
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pt
+*.pth
+*.onnx
+*.engine
+*.db
+*.sqlite3
+
+# Local snapshots
+_archive/
+
+# Claude Code and local tooling
+.claude/
+CLAUDE.md
+brag-output/
+
+# Demo media for the README is allowed
+!assets/
+!assets/**
